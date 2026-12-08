@@ -33,3 +33,27 @@ For a catalogue of `n` records:
 - `index.html` — page structure
 - `styles.css` — responsive dashboard design
 - `app.js` — dataset, search algorithm, oracle, analytics and cost estimates
+
+## Added project sessions (Module 02)
+The **Sessions** page now includes Sessions 07–12 from the supplied session plan:
+- **L07/T07:** Range queries and lazy updates (Fenwick trees and lazy segment trees).
+- **L08/T08:** Persistent catalogue snapshots (copy-on-write, fat nodes and path copying).
+- **L09/T09:** Suffix arrays, LCP and DC3 for description substring lookup.
+- **L10/T10:** Suffix automata for repeated substring membership checks.
+- **L11/T11:** Heavy-light decomposition and link-cut trees for category hierarchies.
+- **L12/T12:** Mo’s algorithm, square-root decomposition and offline range-distinct queries.
+
+Each session lists the project problem, rationale, lecture activity, tutorial implementation, acceptance check and expected artifact evidence. The page also includes the standard 50-minute class routine. Select **Sessions 07–12** from the left navigation.
+
+## Interactive dashboard tools: Sessions 07–12
+
+The session navigation now opens working dashboard experiments instead of lecture notes:
+
+- **07 Range analytics:** query sales totals over a day interval and apply simulated stock range adjustments.
+- **08 Catalogue version history:** create immutable stock snapshots and inspect earlier versions.
+- **09 Suffix-array index:** search product-name substrings and compare indexed results against a direct-scan oracle.
+- **10 Suffix automaton:** check substring membership in product names and verify answers against direct scanning.
+- **11 Category hierarchy:** inspect product/stock aggregates by category and validate category moves against cycles.
+- **12 Offline analytics:** query distinct product IDs over a view-event range using a Mo-style query window and compare with a naive oracle.
+
+These are client-side demonstrations over the bundled sample catalogue; changes are held in the current browser session and do not require a backend.
