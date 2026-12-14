@@ -57,3 +57,8 @@ The session navigation now opens working dashboard experiments instead of lectur
 - **12 Offline analytics:** query distinct product IDs over a view-event range using a Mo-style query window and compare with a naive oracle.
 
 These are client-side demonstrations over the bundled sample catalogue; changes are held in the current browser session and do not require a backend.
+
+
+## Interactive modules 13–18
+
+The dashboard now includes six additional local algorithm workbenches: Bloom filter membership prefiltering, HyperLogLog-style unique visitor estimation, Count-Min Sketch query frequencies, a t-digest-inspired latency centroid demo, MinHash/LSH and SimHash duplicate candidate review with exact Jaccard verification, and Misra–Gries/Space-Saving heavy hitters. These use deterministic synthetic/sample data in the browser and do not require a backend. The latency centroid tool is explicitly an educational t-digest-inspired approximation, not a production t-digest implementation.

@@ -40,3 +40,6 @@
 
 /* Interactive session tool styling */
 .module-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}.module-tools>.panel:only-child{grid-column:1/-1}.module-tools label{display:inline-grid;gap:6px;margin:7px 12px 12px 0;color:#7e8a9b;font-size:10px;font-weight:700}.module-tools input,.module-tools select{min-width:110px;border:1px solid #e5eaf1;border-radius:7px;padding:9px;background:#fff;color:#34445b;font:11px "DM Sans"}.module-tools .primary-btn,.module-tools .secondary-btn{margin:7px 0 12px}.tool-result{background:#f4f7ff;border:1px solid #e8eefc;border-radius:8px;padding:12px;margin:8px 0 13px;color:#455d91;font-size:11px;line-height:1.65}.module-tools .table-panel{margin-top:12px}.module-tools .table-panel table{width:100%}.module-tools .table-panel td,.module-tools .table-panel th{padding:10px 12px}@media(max-width:900px){.module-tools{grid-template-columns:1fr}}
+
+/* Sessions 13–18 interactive module cards and outputs */
+.interactive-session-card{gap:5px}.interactive-session-card .primary-btn{align-self:flex-start;margin-top:10px}.module-tools .tool-result{overflow-wrap:anywhere}.module-tools .table-panel{overflow-x:auto}.module-tools .table-panel table{min-width:520px}.session-module-page .page-intro p{max-width:780px}
